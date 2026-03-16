@@ -1,6 +1,6 @@
 # smollerlm-for-bash
 
-For those weirdos who see [llama2.c](https://github.com/karpathy/llama2.c), see the people who think "Hmmm... what if it ran entirely in SQLite?", and in response counter-think "Too hard! Thankfully Bash is for babies, how hard could it be?".
+For those weirdos who see [llama2.c](https://github.com/karpathy/llama2.c), see the people who think "Hmmm... what if it ran entirely in SQLite?", and in response counter-think "Too hard! Thankfully Bash is for babies, how hard could it be?"... but then realize they forgot to include an operating system and userland with their Bash.
 
 ![](https://raw.githubusercontent.com/Daviljoe193/smollerlm-for-bash/refs/heads/main/its-a-wee-bit-slow.png)
 
